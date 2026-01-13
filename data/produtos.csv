@@ -1,0 +1,16 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Carregar o arquivo
+df = pd.read_csv("data/produtos.csv")
+
+
+# Mostrar primeiras linhas
+print(df.head())
+
+# Estatísticas básicas
+print(df.describe())
+
+# Gráfico simples
+df["Idade"].hist()
+plt.show()
